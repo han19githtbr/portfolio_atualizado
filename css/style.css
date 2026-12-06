@@ -160,7 +160,10 @@ section + section { border-top: 1px solid rgba(30,45,61,0.55); }
 .type-current { background: rgba(0,229,160,0.1); color: var(--green); border: 1px solid rgba(0,229,160,0.2); }
 .type-pj { background: rgba(0,145,255,0.1); color: var(--accent2); border: 1px solid rgba(0,145,255,0.2); }
 .type-intern { background: rgba(255,209,102,0.1); color: var(--yellow); border: 1px solid rgba(255,209,102,0.2); }
-.exp-desc { font-size: 0.88rem; color: var(--text2); line-height: 1.7; margin-bottom: 14px; }
+.exp-desc { font-size: 0.88rem; color: var(--text2); line-height: 1.7; margin-bottom: 12px; }
+.exp-highlights { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.exp-highlights li { position: relative; padding-left: 16px; font-size: 0.84rem; color: var(--text2); line-height: 1.65; }
+.exp-highlights li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); font-size: 0.8rem; }
 .exp-techs { display: flex; flex-wrap: wrap; gap: 6px; }
 .tech-pill { font-family: var(--mono); font-size: 0.68rem; padding: 3px 10px; border-radius: 4px; background: var(--bg3); border: 1px solid var(--border); color: var(--text3); }
 

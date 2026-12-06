@@ -23,20 +23,34 @@
     "skills_tools": "Ferramentas & Plataformas",
     "exp_label": "Carreira",
     "exp_title": "Experiência Profissional",
-    "exp_current": "● Atual (Colaborador)",
+    "exp_current": "● Atual · PJ · Remoto",
     "exp_pj": "PJ · Remoto",
-    "exp_intern": "Estágio",
+    "exp_intern": "Estágio · Presencial",
     "experiences": [
       {
         "role": "Desenvolvedor Front-end",
         "company": "FIKIRIA",
         "period": "Abr 2025 — Atual",
         "type": "current",
-        "desc": "Desenvolvimento e manutenção da plataforma Web e do aplicativo móvel que capta os dados pela tecnologia IoT(Internet das Coisas).",
+        "desc": "Desenvolvimento da plataforma FIKIRIA Guard (web + app mobile) para monitoramento contínuo de ambientes críticos com dispositivos IoT e entregas em sprints semanais.",
+        "highlights": [
+          "Dashboards, alertas em tempo real, dispositivos IoT, relatórios, notificações (Web Push, SMS, e-mail) e APIs de integração com ERP.",
+          "Participação na migração da stack de Firebase + JavaScript para Lovable + React 19 + TypeScript (TanStack Start/Router, Tailwind CSS v4, shadcn/ui), com backend em Supabase/Lovable Cloud (PostgreSQL, Auth, RLS, migrations versionadas) e empacotamento mobile com Capacitor.",
+          "Code review, branching strategy, CI (lint, build e checagem de secrets) via GitHub Actions, testes com Vitest e melhorias contínuas de UX/UI a partir do feedback dos usuários.",
+          "Aceleração do ciclo de desenvolvimento com IA (Lovable, GitHub Copilot e Codex) para geração de código, revisão e correção de bugs."
+        ],
         "techs": [
+          "React 19",
+          "TypeScript",
+          "TanStack",
+          "Tailwind CSS v4",
+          "shadcn/ui",
+          "Supabase",
+          "PostgreSQL",
+          "Capacitor",
           "Firebase",
-          "JavaScript",
-          "GitLab"
+          "Vitest",
+          "GitHub Actions"
         ]
       },
       {
@@ -44,25 +58,40 @@
         "company": "Crosoften",
         "period": "Abr 2024 — Ago 2024",
         "type": "pj",
-        "desc": "Desenvolvimento de interfaces Front-end, integração e manutenção de aplicações Web. Metodologia ágil com daily meetings para discutir sprints, pendências e próximos passos. Desenvolvimento, commit e implementação de correções solicitadas pelos clientes.",
+        "desc": "Atuação remota no desenvolvimento e manutenção de aplicações web para clientes com metodologia ágil.",
+        "highlights": [
+          "Desenvolvimento de interfaces responsivas e integração de APIs REST em Angular para aplicações web de clientes.",
+          "Participação ativa em dailies de sprint — alinhamento de prioridades, gestão de pendências e planejamento de próximas entregas.",
+          "Implementação de correções e ajustes solicitados diretamente pelos clientes, garantindo satisfação e entrega dentro do prazo."
+        ],
         "techs": [
           "Angular",
-          "Node.js"
+          "TypeScript",
+          "REST APIs",
+          "Node.js",
+          "Git"
         ]
       },
       {
-        "role": "Estagiário de Desenvolvimento Web",
+        "role": "Estagiário de Desenvolvimento Web e Suporte de TI",
         "company": "Procuradoria Geral do Município de Nova Iguaçu",
         "period": "Abr 2021 — Jul 2022",
         "type": "intern",
-        "desc": "Auxílio no desenvolvimento e manutenção do site institucional e do sistema de controle de ponto da Procuradoria. Suporte técnico a servidores, manutenção de bancos de dados e construção das páginas Web com Elementor (WordPress). Backup de conteúdo com o plugin UpdraftPlus.",
+        "desc": "Atuação presencial no desenvolvimento e manutenção de sistemas internos e site institucional, combinada ao suporte técnico de TI (N1/N2) aos servidores.",
+        "highlights": [
+          "Desenvolvimento e manutenção do site institucional e de sistemas internos em WordPress, HTML, CSS, JavaScript e módulos back-end em Java + Spring Boot.",
+          "Suporte técnico de TI presencial (N1/N2): diagnóstico e resolução de incidentes de hardware, software e redes (conectividade/TCP-IP), manutenção dos bancos de dados internos e inventário/gestão de ativos de TI.",
+          "Instalação e padronização de softwares — incluindo tecnologia assistiva para acessibilidade digital de servidores com deficiência — além de configuração e manutenção de impressoras."
+        ],
         "techs": [
           "WordPress",
-          "HTML",
-          "CSS",
+          "HTML5",
+          "CSS3",
           "JavaScript",
           "Java",
-          "Spring Boot"
+          "Spring Boot",
+          "Suporte N1/N2",
+          "Redes TCP/IP"
         ]
       }
     ],
@@ -187,20 +216,34 @@
     "skills_tools": "Tools & Platforms",
     "exp_label": "Career",
     "exp_title": "Professional Experience",
-    "exp_current": "● Current (Collaborator)",
+    "exp_current": "● Current · PJ · Remote",
     "exp_pj": "PJ · Remote",
-    "exp_intern": "Internship",
+    "exp_intern": "Internship · On-site",
     "experiences": [
       {
         "role": "Front-end Developer",
         "company": "FIKIRIA",
         "period": "Apr 2025 — Present",
         "type": "current",
-        "desc": "Development and maintenance of the web platform and mobile application that collects data using IoT (Internet of Things) technology.",
+        "desc": "Development of the FIKIRIA Guard platform (web + mobile app) for continuous monitoring of critical environments with IoT devices and weekly sprint deliveries.",
+        "highlights": [
+          "Dashboards, real-time alerts, IoT devices, reports, notifications (Web Push, SMS, email), and ERP integration APIs.",
+          "Stack migration from Firebase + JavaScript to Lovable + React 19 + TypeScript (TanStack Start/Router, Tailwind CSS v4, shadcn/ui), with Supabase/Lovable Cloud backend (PostgreSQL, Auth, RLS, versioned migrations) and mobile packaging with Capacitor.",
+          "Code review, branching strategy, CI (lint, build, and secret scanning) via GitHub Actions, testing with Vitest, and continuous UX/UI improvements from user feedback.",
+          "AI-accelerated development workflow using Lovable, GitHub Copilot, and Codex for code generation, review, and bug fixing."
+        ],
         "techs": [
+          "React 19",
+          "TypeScript",
+          "TanStack",
+          "Tailwind CSS v4",
+          "shadcn/ui",
+          "Supabase",
+          "PostgreSQL",
+          "Capacitor",
           "Firebase",
-          "JavaScript",
-          "GitLab"
+          "Vitest",
+          "GitHub Actions"
         ]
       },
       {
@@ -208,25 +251,40 @@
         "company": "Crosoften",
         "period": "Apr 2024 — Aug 2024",
         "type": "pj",
-        "desc": "Development of Front-end interfaces, integration and maintenance of Web applications. Agile methodology with daily meetings to discuss sprints, pending tasks and next steps. Development, commit and implementation of client-requested fixes.",
+        "desc": "Remote front-end development and maintenance of client web applications in an agile team.",
+        "highlights": [
+          "Development of responsive interfaces and REST API integration in Angular for client web applications.",
+          "Active participation in sprint dailies — aligning priorities, managing pending tasks, and planning upcoming deliveries.",
+          "Implementation of client-requested fixes and adjustments, ensuring satisfaction and on-time delivery."
+        ],
         "techs": [
           "Angular",
-          "Node.js"
+          "TypeScript",
+          "REST APIs",
+          "Node.js",
+          "Git"
         ]
       },
       {
-        "role": "Web Development Intern",
-        "company": "Attorney General of Nova Iguaçu",
+        "role": "Web Development & IT Support Intern",
+        "company": "Attorney General's Office of Nova Iguaçu",
         "period": "Apr 2021 — Jul 2022",
         "type": "intern",
-        "desc": "Assistance in the development and maintenance of the institutional website and the attendance control system of the Attorney's Office. Technical support for servers, database maintenance, and creation of web pages using Elementor (WordPress). Content backup using the UpdraftPlus plugin.",
+        "desc": "On-site internship combining institutional website and internal systems development with L1/L2 IT support for public staff.",
+        "highlights": [
+          "Development and maintenance of the institutional website and internal systems using WordPress, HTML, CSS, JavaScript, and Java + Spring Boot back-end modules.",
+          "On-site L1/L2 IT support: diagnosing and resolving hardware, software, and network (TCP/IP) incidents, maintaining internal databases, and managing IT asset inventory.",
+          "Software installation and standardization — including assistive technology for staff with disabilities (digital accessibility) — as well as printer setup and maintenance."
+        ],
         "techs": [
           "WordPress",
-          "HTML",
-          "CSS",
+          "HTML5",
+          "CSS3",
           "JavaScript",
           "Java",
-          "Spring Boot"
+          "Spring Boot",
+          "IT Support L1/L2",
+          "TCP/IP Networks"
         ]
       }
     ],
@@ -351,20 +409,34 @@
     "skills_tools": "Outils & Plateformes",
     "exp_label": "Carrière",
     "exp_title": "Expérience Professionnelle",
-    "exp_current": "● Actuel (Collaborateur)",
+    "exp_current": "● Actuel · PJ · Télétravail",
     "exp_pj": "PJ · Télétravail",
-    "exp_intern": "Stage",
+    "exp_intern": "Stage · Présentiel",
     "experiences": [
       {
         "role": "Développeur Front-end",
         "company": "FIKIRIA",
         "period": "Avr 2025 — Présent",
         "type": "current",
-        "desc": "Développement et maintenance de la plateforme web et de l'application mobile qui collecte des données grâce à la technologie IoT (Internet des objets).",
+        "desc": "Développement de la plateforme FIKIRIA Guard (web + application mobile) pour la surveillance continue d'environnements critiques avec appareils IoT et livraisons en sprints hebdomadaires.",
+        "highlights": [
+          "Tableaux de bord, alertes en temps réel, appareils IoT, rapports, notifications (Web Push, SMS, e-mail) et API d'intégration ERP.",
+          "Participation à la migration de la stack Firebase + JavaScript vers Lovable + React 19 + TypeScript (TanStack Start/Router, Tailwind CSS v4, shadcn/ui), avec back-end Supabase/Lovable Cloud (PostgreSQL, Auth, RLS, migrations versionnées) et packaging mobile via Capacitor.",
+          "Revue de code, stratégie de branches, CI (lint, build et vérification de secrets) via GitHub Actions, tests avec Vitest et amélioration continue de l'UX/UI selon les retours utilisateurs.",
+          "Accélération du cycle de développement avec l'IA (Lovable, GitHub Copilot et Codex) pour la génération de code, la revue et la correction de bugs."
+        ],
         "techs": [
+          "React 19",
+          "TypeScript",
+          "TanStack",
+          "Tailwind CSS v4",
+          "shadcn/ui",
+          "Supabase",
+          "PostgreSQL",
+          "Capacitor",
           "Firebase",
-          "JavaScript",
-          "GitLab"
+          "Vitest",
+          "GitHub Actions"
         ]
       },
       {
@@ -372,25 +444,40 @@
         "company": "Crosoften",
         "period": "Avr 2024 — Août 2024",
         "type": "pj",
-        "desc": "Développement d'interfaces Front-end, intégration et maintenance d'applications Web. Méthodologie agile avec des réunions quotidiennes pour discuter des sprints, des tâches en attente et les prochaines étapes. Développement, commit et implémentation des corrections demandées par les clients.",
+        "desc": "Développement front-end à distance et maintenance d'applications web clients en méthodologie agile.",
+        "highlights": [
+          "Développement d'interfaces responsives et intégration d'API REST en Angular pour des applications web clients.",
+          "Participation active aux dailies de sprint — alignement des priorités, gestion des tâches en attente et planification des livraisons.",
+          "Implémentation des corrections et ajustements demandés directement par les clients, dans le respect des délais."
+        ],
         "techs": [
           "Angular",
-          "Node.js"
+          "TypeScript",
+          "REST APIs",
+          "Node.js",
+          "Git"
         ]
       },
       {
-        "role": "Stagiaire en Développement Web",
-        "company": "Bureau du procureur général de la municipalité de Nova Iguaçu",
+        "role": "Stagiaire en Développement Web et Support IT",
+        "company": "Bureau du Procureur Général de Nova Iguaçu",
         "period": "Avr 2021 — Juil 2022",
         "type": "intern",
-        "desc": "Assistance au développement et à la maintenance du site institutionnel et du système de contrôle de présence du bureau du procureur. Support technique des serveurs, maintenance des bases de données et création de pages web avec Elementor (WordPress). Sauvegarde du contenu avec le plugin UpdraftPlus.",
+        "desc": "Stage en présentiel combinant le développement de systèmes internes et du site institutionnel avec le support informatique (N1/N2) aux agents.",
+        "highlights": [
+          "Développement et maintenance du site institutionnel et de systèmes internes en WordPress, HTML, CSS, JavaScript et modules back-end en Java + Spring Boot.",
+          "Support technique IT (N1/N2) : diagnostic et résolution d'incidents matériels, logiciels et réseau (TCP/IP), maintenance des bases de données internes et inventaire du parc informatique.",
+          "Installation et standardisation de logiciels — y compris des technologies d'assistance pour l'accessibilité numérique — ainsi que configuration et maintenance d'imprimantes."
+        ],
         "techs": [
           "WordPress",
-          "HTML",
-          "CSS",
+          "HTML5",
+          "CSS3",
           "JavaScript",
           "Java",
-          "Spring Boot"
+          "Spring Boot",
+          "Support N1/N2",
+          "Réseaux TCP/IP"
         ]
       }
     ],

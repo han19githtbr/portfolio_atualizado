@@ -11,7 +11,7 @@ function renderExperience(lang) {
   const typeClasses = { current: 'type-current', pj: 'type-pj', intern: 'type-intern' };
 
   document.getElementById('timeline-content').innerHTML = d.experiences.map(exp => `
-    <div class="timeline-item">
+    <article class="timeline-item">
       <div class="exp-header">
         <div>
           <div class="exp-role">${exp.role}</div>
@@ -21,8 +21,13 @@ function renderExperience(lang) {
       </div>
       <span class="exp-type ${typeClasses[exp.type]}">${typeLabels[exp.type]}</span>
       <div class="exp-desc">${exp.desc}</div>
+      ${exp.highlights && exp.highlights.length ? `
+        <ul class="exp-highlights">
+          ${exp.highlights.map(h => `<li>${h}</li>`).join('')}
+        </ul>
+      ` : ''}
       <div class="exp-techs">${exp.techs.map(t => `<span class="tech-pill">${t}</span>`).join('')}</div>
-    </div>
+    </article>
   `).join('');
 }
 
