@@ -1,15 +1,15 @@
-const CACHE_NAME = 'handy-portfolio-v1';
+const CACHE_NAME = 'handy-portfolio-v2';
 
 // Todos os arquivos que serão cacheados para uso offline
 const ASSETS_TO_CACHE = [
-  '/',
-  '/index.html',
-  '/css/style.css',
-  '/js/index.js',
-  '/data.json',
-  '/img/perfil_portfolio.png',
-  '/img/icon-192.png',
-  '/img/icon-512.png',
+  './',
+  './index.html',
+  './css/style.css',
+  './js/index.js',
+  './data.json',
+  './img/perfil_portfolio.png',
+  './img/icon-192.png',
+  './img/icon-512.png',
   'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap'
 ];
 
@@ -41,18 +41,43 @@ self.addEventListener('activate', event => {
   self.clients.claim();
 });
 
-// ===== FETCH: estratégia Cache First, fallback para rede =====
+// ===== FETCH: Network First para HTML/JSON/CSS/JS, Cache First para mídia =====
 self.addEventListener('fetch', event => {
-  // Ignora requisições não-GET e extensões de browser
   if (event.request.method !== 'GET') return;
+
+  const url = new URL(event.request.url);
+  const isAppShell =
+    event.request.destination === 'document' ||
+    url.pathname.endsWith('.json') ||
+    url.pathname.endsWith('.css') ||
+    url.pathname.endsWith('.js');
+
+  if (isAppShell) {
+    event.respondWith(
+      fetch(event.request)
+        .then(networkResponse => {
+          if (networkResponse && networkResponse.status === 200 && networkResponse.type !== 'opaque') {
+            const responseClone = networkResponse.clone();
+            caches.open(CACHE_NAME).then(cache => cache.put(event.request, responseClone));
+          }
+          return networkResponse;
+        })
+        .catch(() =>
+          caches.match(event.request).then(cached => {
+            if (cached) return cached;
+            if (event.request.destination === 'document') {
+              return caches.match('./index.html');
+            }
+          })
+        )
+    );
+    return;
+  }
 
   event.respondWith(
     caches.match(event.request).then(cachedResponse => {
-      if (cachedResponse) {
-        return cachedResponse; // Retorna do cache
-      }
+      if (cachedResponse) return cachedResponse;
 
-      // Se não estiver no cache, busca na rede e cacheia dinamicamente
       return fetch(event.request)
         .then(networkResponse => {
           if (
@@ -67,12 +92,7 @@ self.addEventListener('fetch', event => {
           }
           return networkResponse;
         })
-        .catch(() => {
-          // Fallback offline: retorna index.html para navegação
-          if (event.request.destination === 'document') {
-            return caches.match('./index.html');
-          }
-        });
+        .catch(() => undefined);
     })
   );
 });

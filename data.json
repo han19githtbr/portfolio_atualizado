@@ -7,6 +7,7 @@
     "nav_education": "Formação",
     "nav_extra": "Extracurricular",
     "nav_contact": "Contato",
+    "hero_status": "Em constante desenvolvimento",
     "hero_role": "Desenvolvedor Front-end",
     "hero_subtitle": "Sou um desenvolvedor focado em criar interfaces que valorizam a experiência da usuário e procuro utilizar as boas práticas de desenvolvimento de software.",
     "lang_pt": "🇧🇷 Português — Avançado",
@@ -67,23 +68,31 @@
     ],
     "proj_label": "Portfólio",
     "proj_title": "Projetos em Destaque",
+    "proj_deploy": "Acessar Deploy",
+    "proj_code": "GitHub",
     "proj_full_portfolio": "Ver Portfólio Completo (em construção)",
     "projects": [
       {
-        "icon": "🎮",
+        "icon": "🔍",
         "color": "rgba(0,212,255,0.15)",
         "border": "rgba(0,212,255,0.2)",
-        "name": "Jogo de Aprendizagem de Francês",
-        "desc": "Plataforma interativa para aprendizado de francês com autenticação, imagens em banco de dados, Web Sockets para comunicação em tempo real entre páginas e consumo de APIs de áudio/vídeo com limite de requisições.",
+        "name": "Pattern Checker",
+        "desc": "Aplicação full-stack de Processamento de Imagens para segmentação e comparação de imagens de texto (detecção de plágio). Executa um pipeline de 7 etapas em OpenCV — escala de cinza, filtro bilateral, binarização de Otsu, bordas de Canny, detecção de contornos e recorte de caracteres — com painel de transparência técnica e exportação em ZIP.",
         "techs": [
-          "Next.js",
-          "MongoDB",
-          "Web Sockets",
-          "Speech Synthesis",
-          "Vercel"
+          "Python",
+          "OpenCV",
+          "NumPy",
+          "FastAPI",
+          "Pytest",
+          "MongoDB Atlas",
+          "React 18",
+          "TypeScript",
+          "Vite",
+          "Axios",
+          "JSZip"
         ],
-        "demo": "https://french-game.vercel.app/",
-        "github": "https://github.com/han19githtbr/french_game.git"
+        "demo": "https://process-pics-app.vercel.app/",
+        "github": "https://github.com/han19githtbr/process_pics_app"
       },
       {
         "icon": "✅",
@@ -223,23 +232,31 @@
     ],
     "proj_label": "Portfolio",
     "proj_title": "Featured Projects",
+    "proj_deploy": "Live Demo",
+    "proj_code": "GitHub",
     "proj_full_portfolio": "View Full Portfolio (under construction)",
     "projects": [
       {
-        "icon": "🎮",
+        "icon": "🔍",
         "color": "rgba(0,212,255,0.15)",
         "border": "rgba(0,212,255,0.2)",
-        "name": "French Learning Game",
-        "desc": "Interactive platform for learning French with authentication, database-stored images, Web Sockets for real-time communication between pages, and audio/video API consumption with rate limiting.",
+        "name": "Pattern Checker",
+        "desc": "Full-stack Image Processing application for text image segmentation and comparison (plagiarism detection). Runs a 7-stage OpenCV pipeline — grayscale, bilateral filter, Otsu thresholding, Canny edges, contour detection, and character cropping — with a technical transparency panel and ZIP export.",
         "techs": [
-          "Next.js",
-          "MongoDB",
-          "Web Sockets",
-          "Speech Synthesis",
-          "Vercel"
+          "Python",
+          "OpenCV",
+          "NumPy",
+          "FastAPI",
+          "Pytest",
+          "MongoDB Atlas",
+          "React 18",
+          "TypeScript",
+          "Vite",
+          "Axios",
+          "JSZip"
         ],
-        "demo": "https://french-game.vercel.app/",
-        "github": "https://github.com/han19githtbr/french_game.git"
+        "demo": "https://process-pics-app.vercel.app/",
+        "github": "https://github.com/han19githtbr/process_pics_app"
       },
       {
         "icon": "✅",
@@ -379,23 +396,30 @@
     ],
     "proj_label": "Portfolio",
     "proj_title": "Projets principaux",
-    
+    "proj_deploy": "Voir le Déploiement",
+    "proj_code": "GitHub",
     "projects": [
       {
-        "icon": "🎮",
+        "icon": "🔍",
         "color": "rgba(0,212,255,0.15)",
         "border": "rgba(0,212,255,0.2)",
-        "name": "Jeu d'Apprentissage du Français",
-        "desc": "Plateforme interactive pour apprendre le français avec authentification, images stockées en base de données, Web Sockets pour la communication en temps réel entre les pages et consommation d'APIs audio/vidéo avec limite de requêtes.",
+        "name": "Pattern Checker",
+        "desc": "Application full-stack de traitement d'images pour la segmentation et la comparaison d'images de texte (détection de plagiat). Exécute un pipeline OpenCV en 7 étapes — niveaux de gris, filtre bilatéral, seuillage d'Otsu, contours de Canny, détection de contours et découpage de caractères — avec panneau de transparence technique et exportation ZIP.",
         "techs": [
-          "Next.js",
-          "MongoDB",
-          "Web Sockets",
-          "Speech Synthesis",
-          "Vercel"
+          "Python",
+          "OpenCV",
+          "NumPy",
+          "FastAPI",
+          "Pytest",
+          "MongoDB Atlas",
+          "React 18",
+          "TypeScript",
+          "Vite",
+          "Axios",
+          "JSZip"
         ],
-        "demo": "https://french-game.vercel.app/",
-        "github": "https://github.com/han19githtbr/french_game.git"
+        "demo": "https://process-pics-app.vercel.app/",
+        "github": "https://github.com/han19githtbr/process_pics_app"
       },
       {
         "icon": "✅",
@@ -430,7 +454,7 @@
     ],
     "award_label": "Reconnaissance",
     "award_title": "Récompense",
-    "award_badge": "★ Ganhant — Top 6",
+    "award_badge": "★ Gagnant — Top 6",
     "award_event": "Hackathon Desafio Rocinha",
     "award_desc": "L'équipe <strong>Indústrias William</strong> — composée de Deived William da Silva Azevedo, Handy Claude Marie Milliance et Jailson Dias da Silva — a été l'une des <strong>6 équipes gagnantes</strong> du Hackathon Desafio Rocinha avec le projet <strong>Prédiction de Glissement de Terrain</strong>. Le hackathon s'est déroulé dans le cadre du Programme Favela Inteligente en soutien aux Bases pour le Parc d'Innovation Sociale et Durable à Rocinha (Avis de Sélection N° 37/2021).",
     "award_theme": "Innovation Sociale & Durabilité",
