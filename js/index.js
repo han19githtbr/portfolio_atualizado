@@ -2,7 +2,19 @@ let currentLang = 'pt';
 
 // ===== RENDER DYNAMIC SECTIONS =====
 function renderAbout(lang) {
-  document.getElementById('about-text-content').innerHTML = DATA[lang].about_text;
+  const d = DATA[lang];
+  document.getElementById('about-text-content').innerHTML = d.about_text;
+  const skillsEl = document.getElementById('skills-content');
+  if (skillsEl && d.skill_groups) {
+    skillsEl.innerHTML = d.skill_groups.map(group => `
+      <div class="skills-group">
+        <div class="skills-group-title">${group.title}</div>
+        <div class="skills-tags">
+          ${group.items.map(item => `<span class="skill-tag">${item}</span>`).join('')}
+        </div>
+      </div>
+    `).join('');
+  }
 }
 
 function renderExperience(lang) {

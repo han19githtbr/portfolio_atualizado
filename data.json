@@ -17,7 +17,29 @@
     "cta_projects": "Ver Projetos",
     "about_label": "Sobre mim",
     "about_title": "Quem sou eu",
-    "about_text": "<p>Sou desenvolvedor <strong>Front-end</strong> com experiência em WordPress, Angular, JavaScript, Node.js, Git, MySQL, MongoDB, Firebase, React e Next.js. Graduado em <strong>Ciência da Computação</strong> pela UFRRJ, acredito que boas interfaces nascem da combinação entre código limpo e atenção à experiência do usuário.</p><p>Valorizo o <strong>trabalho em equipe</strong>, a boa comunicação e a constante evolução técnica. Tenho disposição para sair da zona de conforto e aprender novas tecnologias e abordagens de resolução de problemas.</p><p>Atualmente desenvolvo projetos pessoais explorando técnicas como <strong>Web Sockets</strong>, <strong>Speech Synthesis/Recognition</strong> e integração com APIs externas, enquanto aprofundo conhecimentos em Docker e Engenharia de IA.</p>",
+    "about_text": "<p>Sou desenvolvedor <strong>Front-end</strong> graduado em <strong>Ciência da Computação</strong> pela UFRRJ, com sólida experiência em <strong>React</strong>, <strong>TypeScript</strong>, <strong>Angular</strong>, <strong>Next.js</strong>, <strong>Node.js</strong>, <strong>Supabase/PostgreSQL</strong>, <strong>Firebase</strong> e integração de <strong>APIs REST</strong>.</p><p>Atuo na plataforma <strong>FIKIRIA Guard</strong> (web e mobile), onde participei da migração da stack de Firebase + JavaScript para Lovable + React 19 + TypeScript, reduzindo pela metade o tempo de desenvolvimento e entrega das sprints com apoio de ferramentas de IA (<strong>Lovable</strong>, <strong>GitHub Copilot</strong> e <strong>Codex</strong>).</p><p>Sou vencedor do <strong>Hackathon Desafio Rocinha 2023 (Top 6)</strong> com solução de IoT e predição em tempo real, e possuo base prática em <strong>suporte técnico e infraestrutura de TI</strong> (inventário de ativos, troubleshooting de hardware e redes, impressoras e tecnologia assistiva) adquirida na Procuradoria Geral do Município de Nova Iguaçu.</p><p>Com fluência em <strong>Português</strong>, <strong>Francês</strong> e <strong>Crioulo</strong> — e <strong>Inglês intermediário</strong> em estudo contínuo —, estou preparado para projetos internacionais e equipes multiculturais, disponível para início imediato (CLT ou PJ).</p>",
+    "skill_groups": [
+      {
+        "title": "Front-end",
+        "items": ["React 19", "Angular", "Next.js", "TanStack Start/Router", "TypeScript", "JavaScript (ES6+)", "Tailwind CSS", "shadcn/ui", "HTML5", "CSS3"]
+      },
+      {
+        "title": "Back-end & Banco de Dados",
+        "items": ["Node.js", "Java", "Spring Boot", "Python", "FastAPI", "Supabase (Auth, RLS)", "PostgreSQL", "MongoDB", "Firebase Firestore", "PHP"]
+      },
+      {
+        "title": "Mobile, PWA & Técnicas",
+        "items": ["Capacitor", "PWA", "Web Push", "Web Sockets", "REST APIs", "OAuth2", "OpenCV / NumPy", "Speech Synthesis/Recognition"]
+      },
+      {
+        "title": "Ferramentas, DevOps & IA Aplicada",
+        "items": ["Git", "GitLab", "GitHub Actions", "Vite", "Vitest", "Pytest", "Cloudflare", "Figma", "WordPress / Elementor", "Lovable", "GitHub Copilot", "Codex", "Claude API", "Docker (em estudo)", "AI Engineering (em estudo)"]
+      },
+      {
+        "title": "Suporte & Infraestrutura de TI",
+        "items": ["Hardware & Redes (TCP/IP)", "Inventário de Ativos de TI", "Impressoras", "Tecnologia Assistiva", "Atendimento N1/N2"]
+      }
+    ],
     "skills_frontend": "Front-end",
     "skills_backend": "Back-end & Banco de Dados",
     "skills_tools": "Ferramentas & Plataformas",
@@ -210,7 +232,29 @@
     "cta_projects": "View Projects",
     "about_label": "About me",
     "about_title": "Who I am",
-    "about_text": "<p>I am a <strong>Front-end developer</strong> with experience in WordPress, Angular, JavaScript, Node.js, Git, MySQL, MongoDB, Firebase, React and Next.js. Graduated in <strong>Computer Science</strong> from UFRRJ, I believe that great interfaces are born from the combination of clean code and attention to user experience.</p><p>I value <strong>teamwork</strong>, good communication and constant technical growth. I am willing to step out of my comfort zone and learn new technologies and problem-solving approaches.</p><p>I currently develop personal projects exploring techniques such as <strong>Web Sockets</strong>, <strong>Speech Synthesis/Recognition</strong> and external API integration, while deepening my knowledge in Docker and AI Engineering.</p>",
+    "about_text": "<p>I am a <strong>Front-end developer</strong> with a Bachelor's degree in <strong>Computer Science</strong> from UFRRJ and solid experience in <strong>React</strong>, <strong>TypeScript</strong>, <strong>Angular</strong>, <strong>Next.js</strong>, <strong>Node.js</strong>, <strong>Supabase/PostgreSQL</strong>, <strong>Firebase</strong>, and <strong>REST API</strong> integration.</p><p>I work on the <strong>FIKIRIA Guard</strong> platform (web and mobile), where I took part in migrating the stack from Firebase + JavaScript to Lovable + React 19 + TypeScript, cutting development and sprint delivery time in half with AI-assisted workflows (<strong>Lovable</strong>, <strong>GitHub Copilot</strong>, and <strong>Codex</strong>).</p><p>Winner of the <strong>Hackathon Desafio Rocinha 2023 (Top 6)</strong> with an IoT + real-time prediction solution, I also bring hands-on experience in <strong>IT support and infrastructure</strong> (asset inventory, hardware/network troubleshooting, printers, and assistive technology) acquired at the Attorney General's Office of Nova Iguaçu.</p><p>Fluent in <strong>Portuguese</strong>, <strong>French</strong>, and <strong>Creole</strong> — with <strong>intermediate English</strong> in continuous improvement — I am ready for international projects and multicultural teams, available for immediate start (CLT or PJ).</p>",
+    "skill_groups": [
+      {
+        "title": "Front-end",
+        "items": ["React 19", "Angular", "Next.js", "TanStack Start/Router", "TypeScript", "JavaScript (ES6+)", "Tailwind CSS", "shadcn/ui", "HTML5", "CSS3"]
+      },
+      {
+        "title": "Back-end & Databases",
+        "items": ["Node.js", "Java", "Spring Boot", "Python", "FastAPI", "Supabase (Auth, RLS)", "PostgreSQL", "MongoDB", "Firebase Firestore", "PHP"]
+      },
+      {
+        "title": "Mobile, PWA & Engineering",
+        "items": ["Capacitor", "PWA", "Web Push", "Web Sockets", "REST APIs", "OAuth2", "OpenCV / NumPy", "Speech Synthesis/Recognition"]
+      },
+      {
+        "title": "Tools, DevOps & Applied AI",
+        "items": ["Git", "GitLab", "GitHub Actions", "Vite", "Vitest", "Pytest", "Cloudflare", "Figma", "WordPress / Elementor", "Lovable", "GitHub Copilot", "Codex", "Claude API", "Docker (learning)", "AI Engineering (learning)"]
+      },
+      {
+        "title": "IT Support & Infrastructure",
+        "items": ["Hardware & Networks (TCP/IP)", "IT Asset Inventory", "Printers", "Assistive Technology", "L1/L2 Support"]
+      }
+    ],
     "skills_frontend": "Front-end",
     "skills_backend": "Back-end & Databases",
     "skills_tools": "Tools & Platforms",
@@ -403,7 +447,29 @@
     "cta_projects": "Voir les Projets",
     "about_label": "À propos de moi",
     "about_title": "Qui suis-je",
-    "about_text": "<p>Je suis développeur <strong>Front-end</strong> avec une expérience en WordPress, Angular, JavaScript, Node.js, Git, MySQL, MongoDB, Firebase, React et Next.js. Diplômé en <strong>Sciences Informatiques</strong> de l'UFRRJ, je crois que les bonnes interfaces naissent de la combinaison entre un code propre et une attention à l'expérience de l'utilisateur.</p><p>Je valorise le <strong>travail en équipe</strong>, la bonne communication et l'évolution technique constante. Je suis prêt à sortir de ma zone de confort et à apprendre de nouvelles technologies et approches de résolution de problèmes.</p><p>Je développe actuellement des projets personnels explorant des techniques telles que <strong>Web Sockets</strong>, <strong>Speech Synthesis/Recognition</strong> et l'intégration d'APIs externes, tout en approfondissant mes connaissances en Docker et Ingénierie IA.</p>",
+    "about_text": "<p>Je suis développeur <strong>Front-end</strong> diplômé en <strong>Sciences Informatiques</strong> de l'UFRRJ, avec une solide expérience en <strong>React</strong>, <strong>TypeScript</strong>, <strong>Angular</strong>, <strong>Next.js</strong>, <strong>Node.js</strong>, <strong>Supabase/PostgreSQL</strong>, <strong>Firebase</strong> et intégration d'<strong>APIs REST</strong>.</p><p>J'interviens sur la plateforme <strong>FIKIRIA Guard</strong> (web et mobile), où j'ai participé à la migration de Firebase + JavaScript vers Lovable + React 19 + TypeScript, réduisant de moitié le temps de développement et de livraison des sprints grâce à l'adoption de l'IA (<strong>Lovable</strong>, <strong>GitHub Copilot</strong> et <strong>Codex</strong>).</p><p>Lauréat du <strong>Hackathon Desafio Rocinha 2023 (Top 6)</strong> avec une solution IoT + prédiction en temps réel, je dispose également d'une base pratique en <strong>support technique et infrastructure IT</strong> (inventaire d'actifs, dépannage matériel/réseau, imprimantes et technologies d'assistance) acquise au Bureau du Procureur Général de Nova Iguaçu.</p><p>Parlant couramment <strong>Portugais</strong>, <strong>Français</strong> et <strong>Créole</strong> — avec un niveau d'<strong>Anglais intermédiaire</strong> en progression continue —, je suis prêt pour des projets internationaux et des équipes multiculturelles, disponible immédiatement.</p>",
+    "skill_groups": [
+      {
+        "title": "Front-end",
+        "items": ["React 19", "Angular", "Next.js", "TanStack Start/Router", "TypeScript", "JavaScript (ES6+)", "Tailwind CSS", "shadcn/ui", "HTML5", "CSS3"]
+      },
+      {
+        "title": "Back-end & Bases de données",
+        "items": ["Node.js", "Java", "Spring Boot", "Python", "FastAPI", "Supabase (Auth, RLS)", "PostgreSQL", "MongoDB", "Firebase Firestore", "PHP"]
+      },
+      {
+        "title": "Mobile, PWA & Techniques",
+        "items": ["Capacitor", "PWA", "Web Push", "Web Sockets", "REST APIs", "OAuth2", "OpenCV / NumPy", "Speech Synthesis/Recognition"]
+      },
+      {
+        "title": "Outils, DevOps & IA Appliquée",
+        "items": ["Git", "GitLab", "GitHub Actions", "Vite", "Vitest", "Pytest", "Cloudflare", "Figma", "WordPress / Elementor", "Lovable", "GitHub Copilot", "Codex", "Claude API", "Docker (en cours)", "Ingénierie IA (en cours)"]
+      },
+      {
+        "title": "Support & Infrastructure IT",
+        "items": ["Matériel & Réseaux (TCP/IP)", "Inventaire des Actifs IT", "Imprimantes", "Technologies d'Assistance", "Support N1/N2"]
+      }
+    ],
     "skills_frontend": "Front-end",
     "skills_backend": "Back-end & Bases de données",
     "skills_tools": "Outils & Plateformes",
