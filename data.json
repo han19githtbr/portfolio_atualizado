@@ -146,6 +146,27 @@
         "github": "https://github.com/han19githtbr/process_pics_app"
       },
       {
+        "icon": "⛰️",
+        "color": "rgba(255,209,102,0.15)",
+        "border": "rgba(255,209,102,0.2)",
+        "name": "Sistema de Predição de Deslizamento de Terra",
+        "desc": "Sistema web interativo de monitoramento geotécnico, simulação física de encostas, previsão hidrológica de 24h e alertas multicanal (Telegram, WhatsApp/Webhook e SMS), evoluído do projeto vencedor (Top 6) do Hackathon Desafio Rocinha 2023 em parceria com a equipe Indústrias William. Combina 3 modelos científicos (talude infinito, limiar de Caine e velocidade inversa), telemetria IoT (ESP32-S3), clima ao vivo via Open-Meteo e persistência híbrida (MongoDB Atlas + fallback local).",
+        "techs": [
+          "Next.js 16",
+          "React 19",
+          "TypeScript",
+          "MongoDB Atlas",
+          "Recharts",
+          "Open-Meteo API",
+          "ESP32-S3 (IoT)",
+          "REST API",
+          "Telegram / Webhook",
+          "Vercel"
+        ],
+        "demo": "https://industrias-william.vercel.app/",
+        "github": "https://github.com/han19githtbr/industrias_william"
+      },
+      {
         "icon": "✅",
         "color": "rgba(0,229,160,0.15)",
         "border": "rgba(0,229,160,0.2)",
@@ -361,6 +382,27 @@
         "github": "https://github.com/han19githtbr/process_pics_app"
       },
       {
+        "icon": "⛰️",
+        "color": "rgba(255,209,102,0.15)",
+        "border": "rgba(255,209,102,0.2)",
+        "name": "Landslide Prediction System",
+        "desc": "Interactive web system for geotechnical monitoring, physical slope simulation, 24h hydrological forecasting, and multichannel alerts (Telegram, WhatsApp/Webhook, and SMS), evolved from the Hackathon Desafio Rocinha 2023 winning project (Top 6) with Indústrias William. Combines 3 scientific models (infinite slope, Caine threshold, and inverse velocity), IoT telemetry (ESP32-S3), live weather via Open-Meteo, and hybrid persistence (MongoDB Atlas + local fallback).",
+        "techs": [
+          "Next.js 16",
+          "React 19",
+          "TypeScript",
+          "MongoDB Atlas",
+          "Recharts",
+          "Open-Meteo API",
+          "ESP32-S3 (IoT)",
+          "REST API",
+          "Telegram / Webhook",
+          "Vercel"
+        ],
+        "demo": "https://industrias-william.vercel.app/",
+        "github": "https://github.com/han19githtbr/industrias_william"
+      },
+      {
         "icon": "✅",
         "color": "rgba(0,229,160,0.15)",
         "border": "rgba(0,229,160,0.2)",
@@ -573,6 +615,27 @@
         ],
         "demo": "https://process-pics-app.vercel.app/",
         "github": "https://github.com/han19githtbr/process_pics_app"
+      },
+      {
+        "icon": "⛰️",
+        "color": "rgba(255,209,102,0.15)",
+        "border": "rgba(255,209,102,0.2)",
+        "name": "Système de Prédiction de Glissement de Terrain",
+        "desc": "Système web interactif de surveillance géotechnique, simulation physique de versants, prévision hydrologique sur 24h et alertes multicanales (Telegram, WhatsApp/Webhook et SMS), issu du projet lauréat (Top 6) du Hackathon Desafio Rocinha 2023 avec l'équipe Indústrias William. Combine 3 modèles scientifiques (talus infini, seuil de Caine et vitesse inverse), télémétrie IoT (ESP32-S3), météo en direct via Open-Meteo et persistance hybride (MongoDB Atlas + fallback local).",
+        "techs": [
+          "Next.js 16",
+          "React 19",
+          "TypeScript",
+          "MongoDB Atlas",
+          "Recharts",
+          "Open-Meteo API",
+          "ESP32-S3 (IoT)",
+          "REST API",
+          "Telegram / Webhook",
+          "Vercel"
+        ],
+        "demo": "https://industrias-william.vercel.app/",
+        "github": "https://github.com/han19githtbr/industrias_william"
       },
       {
         "icon": "✅",
